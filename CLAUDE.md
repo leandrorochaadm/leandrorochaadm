@@ -60,6 +60,8 @@ Ao mudar conteúdo do currículo:
 
 O TeX Live instalado é o **BasicTeX**, que **não tem `latexmk`**. O documento usa `fontspec` + fonte Inter do sistema, então **exige `xelatex`** — `pdflatex` não carrega fontes OpenType do sistema.
 
+**Atalho: `make`** (Mac e Linux). Faz as duas passadas, confere `(2 pages)` e move o PDF para a raiz; com outro número de páginas, pergunta antes de copiar (sem terminal, não copia). Copiar com 3 páginas é só para pré-visualizar: a regra inviolável nº 1 continua valendo para a entrega. No Linux, compila uma cópia em `build/` com a Inter do sistema (`.otf`), sem alterar o `.tex`. `make text` mostra o texto extraído (PDFKit no Mac, `pdftotext` no Linux); `make clean` apaga `build/`. A receita manual equivalente (Mac):
+
 ```bash
 # duas passadas: a 1ª gera .aux/.out, a 2ª estabiliza os bookmarks do hyperref
 xelatex -interaction=nonstopmode -file-line-error -output-directory=build curriculo-leandro-rocha-flutter.tex
