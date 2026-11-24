@@ -2,7 +2,7 @@
 
 # LEANDRO ROCHA DE BRITO
 
-### Desenvolvedor Mobile Flutter Pleno/Sênior
+### Desenvolvedor Mobile Flutter Sênior
 
 <sub>
   <a href="https://www.linkedin.com/in/leandrorochaadm">linkedin.com/in/leandrorochaadm</a> &nbsp;·&nbsp;
@@ -37,7 +37,7 @@ Na Clyvo, startup de telemedicina, entrei com o app nas primeiras telas e **cres
 - **Qualidade e observabilidade:** **Testes unitários e de widget (flutter_test, Mocktail, bloc_test)** | **testes de integração** | **TDD** | **monitoramento e resolução de problemas em produção** (**Firebase Crashlytics**, **Sentry**) | **análise de comportamento e produto** (**PostHog**, Microsoft Clarity) | **CI/CD (GitHub Actions, Codemagic)** | **GitFlow** e **trunk-based**
 - **Firebase:** Authentication | **Analytics (Google Analytics)** | Firestore | Storage | Remote Config | Cloud Messaging (FCM)
 - **Backend e dados:** integração com **APIs REST (RESTful)** com autenticação JWT | **Supabase / PostgreSQL** (Row Level Security, migrations versionadas) | **PocketBase** (API Rules) | SQLite | Cloudflare Workers (JavaScript/TypeScript)
-- **Distribuição e localização:** **desenvolvimento de aplicativos móveis**, publicação em lojas de aplicativos, monitoramento e manutenção de apps **em produção** na **Google Play** e **App Store** (Xcode) | push notifications (FCM e OneSignal) | flavors por ambiente | Internacionalização (i18n) e localização (l10n)
+- **Distribuição e localização:** **desenvolvimento de aplicativos móveis**, publicação em lojas de aplicativos (assinatura de builds), monitoramento e manutenção de apps **em produção** na **Google Play** e **App Store** (Xcode) | push notifications (FCM e OneSignal) | flavors por ambiente | Internacionalização (i18n) e localização (l10n)
 - **Outras:** **Git** (controle de versão) | GitHub | GitLab | **Metodologias ágeis** (**Scrum**, Kanban) | Jira | Figma | Astro
 
 ---
