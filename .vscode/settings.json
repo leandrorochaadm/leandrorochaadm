@@ -22,7 +22,7 @@
   // SyncTeX está DESLIGADO de propósito (sem -synctex=1). O .synctex.gz
   // só funciona se ficar ao lado do PDF, e mantê-lo na raiz contraria a
   // regra de "só .tex e .pdf fora do build/". Como este é um documento
-  // curto de 2 páginas, editado direto no .tex, o clique-para-navegar
+  // curto, editado direto no .tex, o clique-para-navegar
   // entre PDF e fonte não compensa o arquivo extra. Para reativar:
   // acrescente "-synctex=1" aos args e volte a mover o .synctex.gz
   // para a raiz no move-pdf.

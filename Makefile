@@ -1,6 +1,5 @@
 # Build of the CV PDF (Mac and Linux).
-#   make        -> compiles (2 passes) and moves the PDF to the root; if it is not
-#                  2 pages, asks before copying (no terminal: does not copy)
+#   make        -> compiles (2 passes) and moves the PDF to the root
 #   make text   -> prints the text extracted from the PDF (ATS check)
 #   make clean  -> removes build/
 #
@@ -32,10 +31,6 @@ endif
 	@$(XELATEX) $(SRC) > /dev/null || { grep -E '^.*:[0-9]+: ' $(BUILD)/$(NAME).log; exit 1; }
 	@$(XELATEX) $(SRC) > /dev/null || { grep -E '^.*:[0-9]+: ' $(BUILD)/$(NAME).log; exit 1; }
 	@grep 'Output written' $(BUILD)/$(NAME).log
-	@grep -q '(2 pages)' $(BUILD)/$(NAME).log || { \
-	  printf 'ATENÇÃO: o PDF não tem 2 páginas. Copiar para a raiz mesmo assim? [s/N] '; \
-	  { read ans < /dev/tty; } 2> /dev/null || { ans=n; echo; }; \
-	  case "$$ans" in s|S) ;; *) echo 'Não copiado. O PDF ficou em $(BUILD)/.'; exit 1;; esac; }
 	@mv -f $(BUILD)/$(NAME).pdf .
 	@echo 'OK: $(NAME).pdf atualizado na raiz.'
 

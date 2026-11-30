@@ -4,10 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Regras invioláveis
 
-1. **O PDF tem no máximo 2 páginas.** Não é preferência, é requisito. Nenhuma edição do `.tex` está concluída antes de o log confirmar `(2 pages)`. Se a mudança estourar para 3, **corte algo** (ver Orçamento de espaço) — nunca entregue 3 páginas nem reduza fonte/margem para disfarçar.
-2. **O PDF é recompilado a cada alteração do `.tex`.** Ele é entregável versionado; o git não sabe que deriva da fonte. Já aconteceu de um PDF defasado distribuir um claim que havia sido suavizado.
-3. **O `.tex` é o único currículo; o `README.md` é o hub de projetos públicos** (decisão do Leandro, Novembro/2026). O README não repete Apresentação, Habilidades nem Experiências: tem o cabeçalho de contato com o link do PDF e um card por projeto público escolhido. O que ele afirma sobre um projeto segue o mesmo teto de claims (camada 1) e tem que bater com o código e o README do próprio repositório. Os contatos do cabeçalho (LinkedIn, GitHub, telefone, e-mail, `100% remoto`) existem nos dois arquivos: mudou num, muda no outro.
-4. **Nada que ultrapasse o teto de claims** (camada 1 em Regras de conteúdo) **entra sem que o conflito seja apontado ao Leandro primeiro**, com o limite nomeado e a alternativa defensável na mesa. A decisão final é dele; o que não pode acontecer é ele descobrir na entrevista.
+1. **O PDF é recompilado a cada alteração do `.tex`.** Ele é entregável versionado; o git não sabe que deriva da fonte. Já aconteceu de um PDF defasado distribuir um claim que havia sido suavizado.
+2. **O `.tex` é o único currículo; o `README.md` é o hub de projetos públicos** (decisão do Leandro, Novembro/2026). O README não repete Apresentação, Habilidades nem Experiências: tem o cabeçalho de contato com o link do PDF e um card por projeto público escolhido. O que ele afirma sobre um projeto segue o mesmo teto de claims (camada 1) e tem que bater com o código e o README do próprio repositório. Os contatos do cabeçalho (LinkedIn, GitHub, telefone, e-mail, `100% remoto`) existem nos dois arquivos: mudou num, muda no outro.
+3. **Nada que ultrapasse o teto de claims** (camada 1 em Regras de conteúdo) **entra sem que o conflito seja apontado ao Leandro primeiro**, com o limite nomeado e a alternativa defensável na mesa. A decisão final é dele; o que não pode acontecer é ele descobrir na entrevista.
 
 ## O que é este repositório
 
@@ -18,7 +17,7 @@ Não é um projeto de software: é o **currículo do Leandro Rocha de Brito** (D
 | `curriculo-leandro-rocha-flutter.tex` | PDF de candidatura, otimizado para ATS | recrutador / robô de triagem |
 | `README.md` | perfil do GitHub: hub de links dos projetos públicos, estilo Linktree | quem chega pelo link do GitHub |
 
-**O README é um hub, não um segundo currículo** (regra inviolável nº 3). Cada card de projeto traz: nome, uma frase com o propósito, uma tabela com **linguagem · gerenciador de estado · arquitetura**, uma linha **Banco de dados** (quando houver), uma linha **Testes** (quando houver: unitários, de widget, golden; tipo sem quantidade, conferido pelo `testWidgets` nos `*_test.dart`), uma linha **Tecnologias** ( pacotes que pesam e hospedagem, tirados do `pubspec.yaml`), de 3 a 5 features principais, links (demo e código) e, quando o README do projeto tiver, **um print** apontando para o arquivo no próprio repositório (`raw.githubusercontent.com/.../main/...`). Os projetos se dividem em "em destaque" (os mais completos, com demo) e "outros projetos". A lista é curada: só entra projeto com atividade de 2024 em diante, e repositório de estudo, curso ou fork fica de fora.
+**O README é um hub, não um segundo currículo** (regra inviolável nº 2). Cada card de projeto traz: nome, uma frase com o propósito, uma tabela com **linguagem · gerenciador de estado · arquitetura**, uma linha **Banco de dados** (quando houver), uma linha **Testes** (quando houver: unitários, de widget, golden; tipo sem quantidade, conferido pelo `testWidgets` nos `*_test.dart`), uma linha **Tecnologias** ( pacotes que pesam e hospedagem, tirados do `pubspec.yaml`), de 3 a 5 features principais, links (demo e código) e, quando o README do projeto tiver, **um print** apontando para o arquivo no próprio repositório (`raw.githubusercontent.com/.../main/...`). Os projetos se dividem em "em destaque" (os mais completos, com demo) e "outros projetos". A lista é curada: só entra projeto com atividade de 2024 em diante, e repositório de estudo, curso ou fork fica de fora.
 
 Ao incluir ou atualizar um card, confira no repositório (pelo `gh api`, sem clonar): o `pubspec.yaml` para o gerenciador de estado, as pastas de `lib/` para a arquitetura, as telas que existem de fato para as features e se o print citado está no repositório. Não liste feature que o código não tem, e não use contagem de testes nem cobertura (mesma decisão do currículo).
 
@@ -48,7 +47,7 @@ Ao mudar conteúdo do currículo:
 
 1. **Cheque o teto antes de escrever.** Leia a camada 1 (Fato) e confirme que o projeto em questão sustenta o que será afirmado.
 2. **Edite o `.tex`.** Aplique as camadas 2 e 3 na redação.
-3. **Recompile** (duas passadas) e confirme `(2 pages)` no log. Estourou? Volte ao Orçamento de espaço.
+3. **Recompile** (duas passadas) e confirme no log que o PDF foi gerado.
 4. **Extraia o texto do PDF** e confira a integridade da extração ATS.
 5. **Se mudou um contato ou um projeto pessoal que tem card no README,** atualize o README na mesma tarefa. O resto do currículo não desce para o README.
 6. **Não commite sem pedir.** Deixe as mudanças no working tree e relate o que mudou.
@@ -57,7 +56,7 @@ Ao mudar conteúdo do currículo:
 
 O TeX Live instalado é o **BasicTeX**, que **não tem `latexmk`**. O documento usa `fontspec` + fonte Inter do sistema, então **exige `xelatex`** — `pdflatex` não carrega fontes OpenType do sistema.
 
-**Atalho: `make`** (Mac e Linux). Faz as duas passadas, confere `(2 pages)` e move o PDF para a raiz; com outro número de páginas, pergunta antes de copiar (sem terminal, não copia). Copiar com 3 páginas é só para pré-visualizar: a regra inviolável nº 1 continua valendo para a entrega. No Linux, compila uma cópia em `build/` com a Inter do sistema (`.otf`), sem alterar o `.tex`. `make text` mostra o texto extraído (PDFKit no Mac, `pdftotext` no Linux); `make clean` apaga `build/`. A receita manual equivalente (Mac):
+**Atalho: `make`** (Mac e Linux). Faz as duas passadas, mostra o número de páginas e move o PDF para a raiz. No Linux, compila uma cópia em `build/` com a Inter do sistema (`.otf`), sem alterar o `.tex`. `make text` mostra o texto extraído (PDFKit no Mac, `pdftotext` no Linux); `make clean` apaga `build/`. A receita manual equivalente (Mac):
 
 ```bash
 # duas passadas: a 1ª gera .aux/.out, a 2ª estabiliza os bookmarks do hyperref
@@ -74,10 +73,10 @@ No VSCode, a receita equivalente (`xelatex ×2 → raiz`) está em `.vscode/sett
 
 ### Verificação após editar o `.tex`
 
-**1. Duas páginas** (regra inviolável nº 1):
+**1. PDF gerado:**
 
 ```bash
-grep 'Output written' build/curriculo-leandro-rocha-flutter.log   # precisa dizer "(2 pages)"
+grep 'Output written' build/curriculo-leandro-rocha-flutter.log   # mostra o número de páginas
 ```
 
 **2. Extração ATS íntegra.** **Não há `pdftotext` nesta máquina** (sem poppler) nem PyObjC/Quartz no Python do sistema; o caminho que funciona é PDFKit via Swift:
@@ -94,9 +93,9 @@ swift /tmp/pdftxt.swift curriculo-leandro-rocha-flutter.pdf
 
 No texto extraído, confira: parênteses e hífens presentes (`(FaceTec)`, `multi-tenant`), `PJ` sem espaço no meio, `fl_chart` e `build_runner` inteiros, e a ordem de leitura acompanhando o documento.
 
-## Orçamento de espaço
+## Enxugar o texto
 
-Acréscimo de ~3 linhas já estoura para 3 páginas. Quando algo novo precisa entrar, **abra espaço antes de escrever** — não depois de descobrir que não coube. Candidatos a corte, do mais fraco para o mais forte:
+Não há limite fixo de páginas (decisão do Leandro, Novembro/2026; antes eram 2). Ainda assim, currículo enxuto é currículo lido: quando algo novo entra, confira se algo mais fraco pode sair. Candidatos a corte, do mais fraco para o mais forte:
 
 1. **Item que não passa no teste de over-engineering** (ver seção abaixo) — sai primeiro, porque cortá-lo melhora o texto além de abrir espaço.
 2. **Contagem bruta** — `19 migrations` já saiu por isso; se aparecer outra, é a próxima.
@@ -116,7 +115,7 @@ Quando houver um arquivo de requisitos de vaga em `temp/`, ele é o alvo:
 
 1. **Extraia o vocabulário do job description** — tecnologias, práticas e o nome que a empresa dá ao papel (ex.: "referência técnica").
 2. **Cruze com o título, as Habilidades e o `pdfkeywords`.** Termo que ele domina mas o currículo não nomeia é ganho fácil: acrescente com a grafia usada na vaga. O título abaixo do nome é o ajuste de maior retorno (ver "O topo carrega o maior peso").
-3. **Só entra o que é verdade.** Gap real se reporta ao Leandro; não se preenche. Ver regra inviolável nº 4.
+3. **Só entra o que é verdade.** Gap real se reporta ao Leandro; não se preenche. Ver regra inviolável nº 3.
 4. **Reordene, não invente.** Se a vaga enfatiza testes, o bloco de qualidade sobe dentro da experiência. A ordem é ajuste barato e legítimo.
 
 ## Decisões ATS-safe — não alterar sem revalidar a extração
@@ -202,7 +201,7 @@ Antes de manter qualquer item sofisticado no currículo, ele precisa passar nos 
 2. **Por que essa escolha e não a simples?** A justificativa entra no texto, curta, no lugar do jargão.
 3. **Deu resultado?** Com antes/depois de impacto onde ele existir, sem inventar magnitude.
 
-Não passou nos três: **corte, mesmo que seja verdade.** Item verdadeiro que parece exagero custa mais do que rende — e é o primeiro lugar onde procurar espaço quando o PDF estourar as 2 páginas.
+Não passou nos três: **corte, mesmo que seja verdade.** Item verdadeiro que parece exagero custa mais do que rende — e é o primeiro lugar onde procurar o que cortar.
 
 Atenção especial ao **Lions Pontos**: é projeto voluntário e todo rigor ali (multi-tenant, RLS, cobertura alta, CI barrando merge) parece desproporcional se o motivo não estiver escrito ao lado. Escrito o motivo — dados de clubes não podem se misturar, o ranking define um prêmio e erro de cálculo não é aceitável — o mesmo rigor lê como julgamento. **A justificativa é o que separa "over-engineering" de "critério".**
 
@@ -242,7 +241,7 @@ Peso se mede por três eixos, e basta um forte:
 2. **Autoria** — quanto da decisão foi dele (ver camada 1).
 3. **Reconhecimento de marca** — se o nome da empresa é a âncora que faz o recrutador parar a varredura, o que está embaixo precisa ser escaneável. Uma marca forte em parágrafo denso desperdiça a atenção que ela mesma conquistou.
 
-Por que a variação em vez de bullets em tudo: a triagem é varredura, não leitura. Bullet oferece uma borda a cada duas linhas onde o olho entra e sai; parágrafo é um bloco em que se entra pelo começo ou não se entra. Se todo item tem marcador, nenhum tem destaque, e a tarefa de descobrir o que importa volta para o recrutador. Parágrafo também é tipograficamente mais barato — os blocos em prosa financiam, dentro das 2 páginas, os bullets dos blocos que importam.
+Por que a variação em vez de bullets em tudo: a triagem é varredura, não leitura. Bullet oferece uma borda a cada duas linhas onde o olho entra e sai; parágrafo é um bloco em que se entra pelo começo ou não se entra. Se todo item tem marcador, nenhum tem destaque, e a tarefa de descobrir o que importa volta para o recrutador. Parágrafo também é tipograficamente mais barato — os blocos em prosa financiam os bullets dos blocos que importam.
 
 ### Nunca
 
