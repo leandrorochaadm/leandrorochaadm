@@ -10,6 +10,7 @@
   <a href="https://wa.me/5511997118447">(11) 99711-8447</a>
   <br>
   <a href="mailto:leandrorochaadm@gmail.com">leandrorochaadm@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://portfolio.tektonsoftware.com.br">portfolio.tektonsoftware.com.br</a> &nbsp;·&nbsp;
   100% remoto &nbsp;·&nbsp;
   <b>Aberto a propostas</b>
   <br><br>

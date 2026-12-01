@@ -5,7 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Regras invioláveis
 
 1. **O PDF é recompilado a cada alteração do `.tex`.** Ele é entregável versionado; o git não sabe que deriva da fonte. Já aconteceu de um PDF defasado distribuir um claim que havia sido suavizado.
-2. **O `.tex` é o único currículo; o `README.md` é o hub de projetos públicos** (decisão do Leandro, Novembro/2026). O README não repete Apresentação, Habilidades nem Experiências: tem o cabeçalho de contato com o link do PDF e um card por projeto público escolhido. O que ele afirma sobre um projeto segue o mesmo teto de claims (camada 1) e tem que bater com o código e o README do próprio repositório. Os contatos do cabeçalho (LinkedIn, GitHub, telefone, e-mail, `100% remoto`) existem nos dois arquivos: mudou num, muda no outro.
+2. **O `.tex` é o único currículo; o `README.md` é o hub de projetos públicos** (decisão do Leandro, Novembro/2026). O README não repete Apresentação, Habilidades nem Experiências: tem o cabeçalho de contato com o link do PDF e um card por projeto público escolhido. O que ele afirma sobre um projeto segue o mesmo teto de claims (camada 1) e tem que bater com o código e o README do próprio repositório. Os contatos do cabeçalho (LinkedIn, GitHub, telefone, e-mail, portfólio, `100% remoto`) existem nos dois arquivos: mudou num, muda no outro.
 3. **Nada que ultrapasse o teto de claims** (camada 1 em Regras de conteúdo) **entra sem que o conflito seja apontado ao Leandro primeiro**, com o limite nomeado e a alternativa defensável na mesa. A decisão final é dele; o que não pode acontecer é ele descobrir na entrevista.
 
 ## O que é este repositório
@@ -30,6 +30,7 @@ O bloco de contato do cabeçalho do `README.md` fica assim. O `Aberto a proposta
   <a href="https://wa.me/5511997118447">(11) 99711-8447</a>
   <br>
   <a href="mailto:leandrorochaadm@gmail.com">leandrorochaadm@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://portfolio.tektonsoftware.com.br">portfolio.tektonsoftware.com.br</a> &nbsp;·&nbsp;
   100% remoto &nbsp;·&nbsp;
   <b>Aberto a propostas</b>
   <br><br>
@@ -37,7 +38,7 @@ O bloco de contato do cabeçalho do `README.md` fica assim. O `Aberto a proposta
 </sub>
 ```
 
-Os contatos em si (LinkedIn, GitHub, telefone, e-mail, `100% remoto`) estão nos dois arquivos: mudou num, muda no outro.
+Os contatos em si (LinkedIn, GitHub, telefone, e-mail, portfólio, `100% remoto`) estão nos dois arquivos: mudou num, muda no outro.
 
 `temp/` é área de trabalho ignorada pelo git (respostas de entrevista, requisitos de vagas, gaps/roadmap). Serve de contexto, não é entregável — e é o lugar de qualquer lista volátil (backlog de ajustes, blocos a revisar), que não deve entrar neste arquivo.
 
