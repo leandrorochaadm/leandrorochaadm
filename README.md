@@ -45,7 +45,7 @@ Apura em tempo real o prêmio de associado mais atuante de clubes de serviço, n
 |---|---|---|
 | Dart · Flutter Web (PWA) | Riverpod 3 | Clean Architecture por feature |
 
-**Banco de dados:** PocketBase (SQLite), com isolamento entre clubes por API Rules<br>
+**Banco de dados:** Supabase (PostgreSQL), com isolamento entre clubes por Row Level Security<br>
 **Tecnologias:** GoRouter · Freezed · Cloudflare Workers<br>
 **Testes:** unitários, de widget e golden
 
@@ -53,7 +53,7 @@ Apura em tempo real o prêmio de associado mais atuante de clubes de serviço, n
 - Ranking público por link fixo, aberto sem login, para circular no WhatsApp do clube
 - Lançamento de participação com presença em lote, feito no celular logo depois da reunião
 - Extrato de cada associado, mostrando de onde veio cada ponto
-- Tabela de pontos configurável por clube, com dados de um clube isolados dos outros (API Rules no PocketBase)
+- Tabela de pontos configurável por clube, com dados de um clube isolados dos outros (Row Level Security no Supabase)
 - Encerramento do ano leonístico com trava de escrita e exportação em planilha
 
 [▶️ Abrir a demonstração](https://lions-pontos.tektonsoftwares.workers.dev/demo) · [💻 Código](https://github.com/leandrorochaadm/lions-club-points)
